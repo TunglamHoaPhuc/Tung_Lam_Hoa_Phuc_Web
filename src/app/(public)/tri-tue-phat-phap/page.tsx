@@ -1,5 +1,6 @@
 'use client';
 
+import Link from 'next/link';
 import { WisdomArchiveSection } from '@/features/wisdom/components/WisdomArchiveSection';
 import { SmartSearchAIBar } from '@/components/public/SmartSearchAIBar';
 import { WISDOM_ITEMS } from '@/data/wisdom-archive-data';
@@ -64,6 +65,28 @@ export default function TriTuePhatPhapPage() {
           >
             Tổng hợp bài&nbsp;viết, câu&nbsp;chuyện, pháp&nbsp;âm &amp; video lưu&nbsp;thông pháp&nbsp;bảo của Tùng&nbsp;Lâm&nbsp;Hòa&nbsp;Phúc.
           </p>
+
+          {/* Lối vào nhanh 3 Học Đường Hán Nôm & Kinh Luật Sơ Cấp */}
+          <div className="mt-5 flex flex-wrap items-center justify-center gap-2.5 px-2">
+            <Link
+              href="/tri-tue-phat-phap/hoc-chu-han"
+              className="px-4 py-1.5 rounded-full bg-[#F2C14E]/15 hover:bg-[#F2C14E]/25 border border-[#F2C14E]/50 text-[#ffde59] text-xs sm:text-[13px] font-semibold transition-all shadow-sm"
+            >
+              Nhập Môn Hán Nôm &amp; Từ Điển Thiều Chửu
+            </Link>
+            <Link
+              href="/tri-tue-phat-phap/nhung-dieu-can-ban-danh-cho-nguoi-moi-xuat-gia"
+              className="px-4 py-1.5 rounded-full bg-[#3a2718]/85 hover:bg-[#4b321f] border border-[#f2cc8f]/30 text-[#f2cc8f] text-xs sm:text-[13px] font-medium transition-all"
+            >
+              Mộc Bản Cảnh Sách (Xuất Gia)
+            </Link>
+            <Link
+              href="/tri-tue-phat-phap/so-dang-phat-hoc-giao-khoa-thu"
+              className="px-4 py-1.5 rounded-full bg-[#3a2718]/85 hover:bg-[#4b321f] border border-[#f2cc8f]/30 text-[#f2cc8f] text-xs sm:text-[13px] font-medium transition-all"
+            >
+              Sơ Đẳng Phật Học Giáo Khoa Thư
+            </Link>
+          </div>
         </div>
       </div>
 
